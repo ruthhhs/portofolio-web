@@ -9,8 +9,6 @@ import project1Image from './assets/project-1.png';
 import project2Image from './assets/project-2.png';
 import project3Image from './assets/project-3.png';
 import resumePdf from './assets/resume.pdf';
-import './style.css';
-import './mediaqueries.css';
 
 function App() {
     useEffect(() => {
