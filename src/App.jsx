@@ -59,20 +59,18 @@ function App() {
                             > My Resume
                             </button>
 
-                            <div className="btn-contact-wrapper">
-                                <button
-                                    className="btn btn-contact"
-                                    onClick={() => (window.location.href = '#contact')}
-                                >
-                                    <span className="btn-text">Contact Me</span>
-
-                                    <span className="contact-icons">
-                                        <img className="contact-icon" src={emailIcon} alt="Email" />
-                                        <img className="contact-icon" src={linkedinIcon} alt="LinkedIn" />
-                                        <img className="contact-icon" src={githubIcon} alt="GitHub" />
-                                    </span>
-                                </button>
-                            </div>
+                            <button
+                                className="btn btn-contact"
+                                onClick={() => (window.location.href = '#contact')}
+                            >
+                                <span className="btn-text">Contact Me</span>
+                                <span className="contact-icons">
+                                    <img className="contact-icon" src={emailIcon} alt="Email" />
+                                    <img className="contact-icon" src={linkedinIcon} alt="LinkedIn" />
+                                    <img className="contact-icon" src={githubIcon} alt="GitHub" />
+                                </span>
+                            </button>
+                            
                         </div>
                     </div>
                 </section>

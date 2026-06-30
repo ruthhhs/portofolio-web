@@ -186,10 +186,12 @@
     .home-section .btn-container,
     .btn-container {
         flex-direction: column;
+        align-items: center;
     }
 
-    .btn {
-        width: 100%;
+    .btn,
+    .btn-contact-wrapper{
+        width: 80%;
         min-width: 0;
     }
 
