@@ -63,10 +63,10 @@ header {
     z-index: 100;
 
     /* glass effect */
-    background: var(--primary-superlight);
+    background: rgba(249, 161, 173, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(10px);
-    /* -webkit-backdrop-filter: blur(10px); */
-    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 /* container */
