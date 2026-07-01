@@ -1,10 +1,10 @@
 @media (hover: hover) {
-  .back-to-top:hover {
+    .back-to-top:hover {
     background-color: var(--secondary-dark);
-  }
+    }
 }
 .back-to-top:active {
-  background-color: var(--secondary-dark);
+    background-color: var(--secondary-dark);
 }
 
 /* TABLET ===================== */
@@ -13,10 +13,7 @@
         padding: 80px 8%;
     }
     .about-bento {
-        grid-template-columns: 260px 1fr;
-    }
-    .skills-content .skills {
-        padding: 70px 8rem;
+        flex-direction: row;
     }
 }
 
@@ -50,10 +47,10 @@
         box-shadow: -4px 0 20px var(--shadow);
         display: flex;
         flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 40px;
-        padding: 40px 20px;
+        justify-content: start;
+        align-items: start;
+        gap: 20px;
+        padding: 70px 30px;
         transform: translateX(100%);
         transition: transform 0.35s ease;
         z-index: 105;
@@ -63,8 +60,8 @@
     }
     .nav-head ul {
         flex-direction: column;
-        align-items: center;
-        gap: 28px;
+        align-items: start;
+        gap: 16px;
     }
     .nav-head ul li a {
         font-size: 1.15rem;
@@ -91,16 +88,15 @@
         padding: 60px 6%;
     }
 
-    /* ABOUT — this is the part that was completely broken before:
-       the grid never collapsed on phones because the old rule
-       targeted classes that don't exist in the markup. */
+    /* ABOUT */
     .about-bento {
-        grid-template-columns: 1fr;
+        flex-direction: column;
     }
     .about-profile-card {
         max-width: 100%;
         flex-direction: row;
         text-align: left;
+        justify-content: start;
         gap: 16px;
     }
     .about-avatar {
@@ -109,7 +105,7 @@
         margin-bottom: 0;
     }
     .about-profile-info h3 {
-        font-size: 1.05rem;
+        font-size: 1.1rem;
     }
     .about-desc p {
         text-align: left;
@@ -118,18 +114,13 @@
         max-width: 100%;
     }
 
-    /* SKILLS (currently commented out in HTML, kept ready) */
-    .skills-content .skills {
-        padding: 50px 1.5rem;
-    }
-
     /* PROJECTS */
     .projects-container {
         flex-direction: column;
         align-items: center;
     }
     .card {
-        width: 100%;
+        width: 90%;
         max-width: 380px;
     }
 
@@ -145,6 +136,7 @@
         width: 100%;
     }
     
+    /* BACK TO TOP */
     .back-to-top {
         right: 16px;
         bottom: 16px;
@@ -160,6 +152,10 @@
     }
     .home-section .intro h3 {
         font-size: 1rem;
+    }
+
+    p{
+        font-size: 0.9rem;
     }
 
     .home-section .btn-container,
@@ -183,7 +179,7 @@
     }
 
     footer{
-        padding: 3vh;
+        padding: 2vh;
         height: 10vh;
     }
 }

@@ -3,6 +3,11 @@ import {
     emailIcon,
     githubIcon,
     linkedinIcon,
+    copy,
+    emailIconDark,
+    githubIconDark,
+    linkedinIconDark,
+    copyDark,
 } from '../assets';
 
 function Contact() {
@@ -15,21 +20,22 @@ function Contact() {
 
                 <div className="contact-cards">
                     <a className="contact-card" href="mailto:septrianaruth@gmail.com">
-                        <img src={emailIcon} alt="" />
+                        <img src={emailIconDark} alt="" />
                         <div className="contact-card-text">
                             <h3>Email</h3>
                             <p>septrianaruth@gmail.com</p>
                         </div>
+                        <img className="copy-icon" src={copyDark} alt="Copy" />
                     </a>
                     <a className="contact-card" href="https://www.linkedin.com/in/ruth-septriana/" target="_blank">
-                        <img src={linkedinIcon} alt="" />
+                        <img src={linkedinIconDark} alt="" />
                         <div className="contact-card-text">
                             <h3>LinkedIn</h3>
                             <p>ruth-septriana</p>
                         </div>
                     </a>
                     <a className="contact-card" href="https://github.com/ruthhhs" target="_blank">
-                        <img src={githubIcon} alt="" />
+                        <img src={githubIconDark} alt="" />
                         <div className="contact-card-text">
                             <h3>GitHub</h3>
                             <p>ruthhhs</p>
@@ -37,9 +43,9 @@ function Contact() {
                     </a>
                 </div>
 
-                <div className="btn-container contact-btn-container">
+                {/* <div className="btn-container contact-btn-container">
                     <button className="btn" id="copyEmailBtn" data-email="septrianaruth@gmail.com">Copy Email</button>
-                </div>
+                </div> */}
             </div>
         </section>
     );

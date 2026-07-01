@@ -2,6 +2,11 @@ import homeBg from './assets/home-bg.png';
 import emailIcon from './assets/email.png';
 import githubIcon from './assets/github.png';
 import linkedinIcon from './assets/linkedin.png';
+import copy from './assets/copy.png';
+import emailIconDark from './assets/email-dark.png';
+import githubIconDark from './assets/github-dark.png';
+import linkedinIconDark from './assets/linkedin-dark.png';
+import copyDark from './assets/copy-dark.png';
 import resumePdf from './assets/resume.pdf';
 import profileImage from './assets/profile.jpg';
 import project1Image from './assets/project-1.png';
@@ -16,6 +21,11 @@ export {
   emailIcon,
   githubIcon,
   linkedinIcon,
+  copy,
+  emailIconDark,
+  githubIconDark,
+  linkedinIconDark,
+  copyDark,
   resumePdf,
   profileImage,
   project1Image,
