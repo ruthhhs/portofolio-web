@@ -1,44 +1,4 @@
 export function initScript() {
-    // ===== Mobile navigation (hamburger menu) =====
-    const hamburger = document.getElementById("hamburger");
-    const navHead = document.getElementById("navHead");
-    const navOverlay = document.getElementById("navOverlay");
-
-    function openNav() {
-        navHead.classList.add("active");
-        navOverlay.classList.add("active");
-        hamburger.classList.add("active");
-        hamburger.setAttribute("aria-expanded", "true");
-        document.body.style.overflow = "hidden";
-    }
-
-    function closeNav() {
-        navHead.classList.remove("active");
-        navOverlay.classList.remove("active");
-        hamburger.classList.remove("active");
-        hamburger.setAttribute("aria-expanded", "false");
-        document.body.style.overflow = "";
-    }
-
-    if (hamburger) {
-        hamburger.addEventListener("click", () => {
-            navHead.classList.contains("active") ? closeNav() : openNav();
-        });
-    }
-
-    if (navOverlay) {
-        navOverlay.addEventListener("click", closeNav);
-    }
-
-    document.querySelectorAll(".nav-head a").forEach((link) => {
-        link.addEventListener("click", closeNav);
-    });
-
-    // Close the mobile menu if the viewport grows back to desktop size
-    window.addEventListener("resize", () => {
-        if (window.innerWidth > 700) closeNav();
-    });
-
     // ===== Active nav-link highlighting while scrolling =====
     const sections = document.querySelectorAll("main section[id]");
     const navLinks = document.querySelectorAll(".nav-link");
